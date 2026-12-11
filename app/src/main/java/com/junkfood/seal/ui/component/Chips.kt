@@ -31,7 +31,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.junkfood.seal.R
+import com.argonstone.otter.R
 import com.junkfood.seal.ui.theme.FixedAccentColors
 
 @OptIn(ExperimentalMaterial3Api::class)

@@ -7,7 +7,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
-import com.junkfood.seal.R
+import com.argonstone.otter.R
 import com.junkfood.seal.ui.component.DialogSingleChoiceItem
 import com.junkfood.seal.ui.component.SealDialog
 import com.junkfood.seal.util.NONE

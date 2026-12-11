@@ -9,7 +9,7 @@ import androidx.core.text.isDigitsOnly
 import com.junkfood.seal.App
 import com.junkfood.seal.App.Companion.applicationScope
 import com.junkfood.seal.App.Companion.context
-import com.junkfood.seal.R
+import com.argonstone.otter.R
 import java.util.regex.Pattern
 import kotlin.math.roundToInt
 import kotlinx.coroutines.Dispatchers

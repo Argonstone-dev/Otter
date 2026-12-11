@@ -21,7 +21,7 @@ import com.junkfood.seal.NotificationActionReceiver.Companion.ACTION_KEY
 import com.junkfood.seal.NotificationActionReceiver.Companion.ERROR_REPORT_KEY
 import com.junkfood.seal.NotificationActionReceiver.Companion.NOTIFICATION_ID_KEY
 import com.junkfood.seal.NotificationActionReceiver.Companion.TASK_ID_KEY
-import com.junkfood.seal.R
+import com.argonstone.otter.R
 import com.junkfood.seal.util.PreferenceUtil.getBoolean
 
 private const val TAG = "NotificationUtil"

@@ -18,7 +18,7 @@ import com.junkfood.seal.Downloader.onTaskEnded
 import com.junkfood.seal.Downloader.onTaskError
 import com.junkfood.seal.Downloader.onTaskStarted
 import com.junkfood.seal.Downloader.toNotificationId
-import com.junkfood.seal.R
+import com.argonstone.otter.R
 import com.junkfood.seal.database.objects.CommandTemplate
 import com.junkfood.seal.database.objects.DownloadedVideoInfo
 import com.junkfood.seal.ui.page.settings.network.Cookie

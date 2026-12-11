@@ -11,7 +11,7 @@ import com.junkfood.seal.Downloader
 import com.junkfood.seal.Downloader.State
 import com.junkfood.seal.Downloader.manageDownloadError
 import com.junkfood.seal.Downloader.updatePlaylistResult
-import com.junkfood.seal.R
+import com.argonstone.otter.R
 import com.junkfood.seal.util.CUSTOM_COMMAND
 import com.junkfood.seal.util.DownloadUtil
 import com.junkfood.seal.util.FORMAT_SELECTION

@@ -24,7 +24,7 @@ import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.junkfood.seal.R
+import com.argonstone.otter.R
 import com.junkfood.seal.database.backup.BackupUtil.BackupDestination
 import com.junkfood.seal.database.backup.BackupUtil.BackupType
 import com.junkfood.seal.ui.component.DialogSubtitle
