@@ -46,7 +46,7 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.junkfood.seal.Downloader
-import com.junkfood.seal.R
+import com.argonstone.otter.R
 import com.junkfood.seal.ui.component.ButtonChip
 
 private const val TAG = "TaskLogPage"

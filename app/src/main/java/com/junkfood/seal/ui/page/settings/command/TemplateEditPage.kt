@@ -50,7 +50,7 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.junkfood.seal.R
+import com.argonstone.otter.R
 import com.junkfood.seal.database.objects.CommandTemplate
 import com.junkfood.seal.ui.component.AdjacentLabel
 import com.junkfood.seal.ui.component.BackButton

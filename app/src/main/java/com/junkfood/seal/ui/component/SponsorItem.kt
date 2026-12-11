@@ -19,7 +19,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.min
-import com.junkfood.seal.R
+import com.argonstone.otter.R
 import com.junkfood.seal.ui.common.AsyncImageImpl
 
 fun gitHubAvatar(userLogin: String): String = "https://github.com/${userLogin}.png"

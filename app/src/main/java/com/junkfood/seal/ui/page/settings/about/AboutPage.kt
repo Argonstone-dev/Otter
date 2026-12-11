@@ -45,7 +45,7 @@ import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.tooling.preview.Preview
 import com.junkfood.seal.App
 import com.junkfood.seal.App.Companion.packageInfo
-import com.junkfood.seal.R
+import com.argonstone.otter.R
 import com.junkfood.seal.ui.component.BackButton
 import com.junkfood.seal.ui.component.ConfirmButton
 import com.junkfood.seal.ui.component.PreferenceItem

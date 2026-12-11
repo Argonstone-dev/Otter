@@ -13,7 +13,7 @@ import androidx.annotation.CheckResult
 import androidx.core.content.FileProvider
 import androidx.documentfile.provider.DocumentFile
 import com.junkfood.seal.App.Companion.context
-import com.junkfood.seal.R
+import com.argonstone.otter.R
 import java.io.File
 import okhttp3.internal.closeQuietly
 

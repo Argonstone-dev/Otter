@@ -15,7 +15,7 @@ import androidx.compose.ui.res.painterResource
 import coil.compose.AsyncImagePainter
 import coil.imageLoader
 import coil.request.ImageRequest
-import com.junkfood.seal.R
+import com.argonstone.otter.R
 
 @Composable
 fun AsyncImageImpl(

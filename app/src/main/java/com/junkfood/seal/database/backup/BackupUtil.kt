@@ -2,7 +2,7 @@ package com.junkfood.seal.database.backup
 
 import android.content.Context
 import com.junkfood.seal.App
-import com.junkfood.seal.R
+import com.argonstone.otter.R
 import com.junkfood.seal.database.objects.CommandTemplate
 import com.junkfood.seal.database.objects.DownloadedVideoInfo
 import com.junkfood.seal.database.objects.OptionShortcut
