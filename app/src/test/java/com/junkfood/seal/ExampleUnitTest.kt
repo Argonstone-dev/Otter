@@ -1,6 +1,6 @@
-package com.junkfood.seal
+package com.argonstone.otter
 
-import com.junkfood.seal.util.connectWithDelimiter
+import com.argonstone.otter.util.connectWithDelimiter
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
